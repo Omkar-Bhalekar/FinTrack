@@ -1,6 +1,6 @@
 # FinTrack | Full-Stack Expense Tracker
 
-SpendWise is a full-stack expense tracking application designed to help users manage their finances effectively. It features a React.js frontend, a Node.js/Express.js backend, and uses MongoDB for persistent storage of categorized transactions.
+FinTrack is a full-stack expense tracking application designed to help users manage their finances effectively. It features a React.js frontend, a Node.js/Express.js backend, and uses MongoDB for persistent storage of categorized transactions.
 
 ## Features
 
